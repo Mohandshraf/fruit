@@ -1,0 +1,54 @@
+name: commerc
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # More flexible SDK constraint
+
+dependencies:
+  cloud_firestore: 5.6.12
+  cupertino_icons: ^1.0.8
+  dartz: ^0.10.1
+  device_preview: ^1.3.1
+  dots_indicator: ^4.0.1
+  firebase_auth: ^5.3.1
+  firebase_core: ^3.6.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_facebook_auth: ^7.1.2
+  flutter_svg: ^2.2.0
+  get_it: ^8.2.0
+  google_sign_in: ^6.2.1
+
+# Add dependency overrides to force compatible versions
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Schyler
+      fonts:
+        - asset: fonts/Cairo-Regular.ttf
+        - asset: fonts/Cairo-Medium.ttf
+          weight: 500
+        - asset: fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Cairo-Bold.ttf
+          weight: 700
+          style: italic
+
+flutter_assets:
+  assets_path: assets/images/
+  output_path: lib/constants
+  filename: assets.dart
